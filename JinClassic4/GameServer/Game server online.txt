@@ -1,0 +1,20 @@
+.„°w 0
+start server: 2025-10-12 11:32:35
+current: 2025-10-12 11:33:36
+
+socket thread:   0(max:0)
+world thread:    0(max:0)
+map group 0 thread:   0(max:0)[  0]
+map group 1 thread:   0(max:0)
+map group 2 thread:   0(max:0)
+map group 3 thread:   0(max:0)
+map group 4 thread:   0(max:0)
+debug [0][0][0][0][0]
+OnTimer [  0] Database [  0]
+
+
+players:   0(max:0)
+login: 0/5min, logout: 0/5min
+
+socket bytes:   0/s (pps: 0)
+npc socket bytes: 4722/s (pps: 40)

@@ -1,0 +1,10 @@
+天晴帐号服务器
+2025-10-13 12:20:23
+总在线人数：     0
+
+
+Start up: 12:20, October 13, 2025
+Serve Time: 0 day, 00:00:01 
+Servers:  0, Online:    0, MaxOnline:    0
+Login:       0, CurLoginSpd:   0/minute, MaxLoginSpd:   0/minute
+Login AvgTimeCost:0.00 ms, MaxTimeCost:    0 ms

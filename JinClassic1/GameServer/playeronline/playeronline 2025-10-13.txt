@@ -1,0 +1,6 @@
+date servername currentplayers limitmaxplayer
+18:23:06 .„°w 0 600
+18:24:25 .„°w 0 600
+18:24:55 .„°w 0 600
+18:39:20 .„°w 0 600
+18:43:02 .„°w 0 600

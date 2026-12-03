@@ -1,0 +1,9 @@
+[18:46:33] [INFO] Loaded ServerConfig.ini
+[18:46:33] [INFO] AutoStart enabled. Starting server...
+[18:46:33] [INFO] Saved ServerConfig.ini
+[18:46:33] [INFO] Autopatch Server started on port 15000
+[18:46:33] [INFO] Server IP/Host : 127.0.0.1
+[18:46:33] [INFO] Latest Version : 1000
+[18:46:33] [INFO] Patch folder : jinpatches
+[18:46:33] [INFO] Client will patch from http://127.0.0.1:80/jinpatches/1000.exe
+[18:46:37] [INFO] Server stopped.

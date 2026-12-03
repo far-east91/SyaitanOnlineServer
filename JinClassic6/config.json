@@ -1,0 +1,29 @@
+{
+  "ServerCheckboxStates": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+  ],
+  "ServerPaths": [
+    "C:\\MultipleClassicServer\\JinClassic6\\AccountServer\\6AccountServer.exe",
+    "C:\\MultipleClassicServer\\JinClassic6\\GameServer\\6MSGserver.exe",
+    "C:\\MultipleClassicServer\\JinClassic6\\GameServer\\6NPCserver.exe",
+    "",
+    "",
+    ""
+  ],
+  "SelectedDays": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+  ],
+  "MaintenanceTime": "1.00:00:00",
+  "RestTime": 50
+}

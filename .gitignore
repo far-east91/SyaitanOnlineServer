@@ -1,0 +1,12 @@
+# Live MySQL data (account/player tables) - never commit
+Database/data/
+
+# Runtime output
+*.log
+*.err
+
+# Archives
+*.zip
+
+# Windows shortcuts
+*.lnk

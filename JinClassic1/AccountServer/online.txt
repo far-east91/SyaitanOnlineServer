@@ -1,0 +1,11 @@
+天晴帐号服务器
+2026-12-03 16:13:53
+ 0. SyaitanOnline1	：   1 
+总在线人数：     1
+
+
+Start up: 14:53, December 03, 2026
+Serve Time: 0 day, 01:20:00 
+Servers:  1, Online:    1, MaxOnline:    2
+Login:       0, CurLoginSpd:   0/minute, MaxLoginSpd:   0/minute
+Login AvgTimeCost:0.00 ms, MaxTimeCost:  125 ms

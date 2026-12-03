@@ -1,0 +1,29 @@
+{
+  "ServerCheckboxStates": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+  ],
+  "ServerPaths": [
+    "C:\\MultipleClassicServer\\JinClassic2\\AccountServer\\2AccountServer.exe",
+    "C:\\MultipleClassicServer\\JinClassic2\\GameServer\\2MSGserver.exe",
+    "C:\\MultipleClassicServer\\JinClassic2\\GameServer\\2NPCserver.exe",
+    "",
+    "",
+    ""
+  ],
+  "SelectedDays": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+  ],
+  "MaintenanceTime": "1.00:00:00",
+  "RestTime": 50
+}
